@@ -2407,6 +2407,9 @@ Relacionados por XML
 
 ## Relacionados por XML ##
 Este método recibe el **XML** de relacionados.
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 **Ejemplo de XML**
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -2766,6 +2769,9 @@ Aceptar / Rechazar por XML
 
 ## Aceptar / Rechazar por XML ##
 Este método recibe el **XML** de aceptación / rechazo.
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 **Ejemplo de XML**
 ```xml
 <?xml version='1.0' encoding='utf-8'?>
